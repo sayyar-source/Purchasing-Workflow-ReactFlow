@@ -1,6 +1,8 @@
 # Satın Alma Onay Akışı (örnek proje)
 
-ASP.NET Core 10, EF Core, SQLite ve React Flow ile yazılmış, akışı ekrandan sürükle-bırak çizilen onay süreci.
+**Akış motoru:** kendi yazdığımız onay motoru · **Çizim ekranı:** React Flow · ASP.NET Core 10, EF Core, SQLite
+
+Akışı ekrandan sürükle-bırak çizilen onay süreci. Aynı sürecin Elsa Workflows ile yazılmış hali: [Purchasing-Workflow-Elsa](https://github.com/sayyar-source/Purchasing-Workflow-Elsa).
 
 ## Çalıştırma
 
