@@ -1,4 +1,4 @@
-# Satın Alma Onay Akışı (örnek proje)
+# Satın alma onay akışı, React Flow ile (örnek proje)
 
 **Akış motoru:** kendi yazdığımız onay motoru · **Çizim ekranı:** React Flow · ASP.NET Core 10, EF Core, SQLite
 
